@@ -1,0 +1,33 @@
+# =====================
+# Q2 – Node.js / Express / MongoDB Backend
+# =====================
+
+# ---- Dependencies ----
+node_modules/
+
+# ---- Environment variables (secrets, DB URIs, JWT keys) ----
+.env
+.env.*
+
+# ---- Logs ----
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- Test coverage ----
+coverage/
+.nyc_output/
+
+# ---- Build / compiled output ----
+dist/
+build/
+
+# ---- OS generated ----
+.DS_Store
+Thumbs.db
+
+# ---- Editor ----
+.vscode/
+.idea/

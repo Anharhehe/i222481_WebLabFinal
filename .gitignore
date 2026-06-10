@@ -1,0 +1,47 @@
+# =====================
+# Root .gitignore
+# Covers both Q1 and Q2
+# =====================
+
+# ---- Node / npm ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ---- Environment variables (NEVER push secrets) ----
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ---- React / Build output ----
+Q1/admin-dashboard/build/
+Q1/admin-dashboard/.pnp
+Q1/admin-dashboard/.pnp.js
+Q1/admin-dashboard/coverage/
+
+# ---- OS generated ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---- Logs ----
+logs/
+*.log
+
+# ---- Editor / IDE ----
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
